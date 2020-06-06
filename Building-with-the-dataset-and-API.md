@@ -1,4 +1,4 @@
-The [structured dataset](https://github.com/2020PB/police-brutality/tree/data_build) is built by a script that processes the data every time a change is made. This allows sites to ingest the data and build new front ends.
+The [structured dataset](https://github.com/2020PB/police-brutality/tree/data_build) is built by a [script](https://github.com/2020PB/police-brutality/tree/master/tools) that processes the data every time a change is made. This allows sites to ingest the data and build new front ends.
 
 # Sites and apps built with the dataset
 
