@@ -17,7 +17,7 @@ The [structured dataset](https://github.com/2020PB/police-brutality/tree/data_bu
 * https://frontend-1750f.web.app/
 * https://maminian.github.io/brutality-map/
 * https://2020policebrutality.netlify.app/
-* https://datastudio.google.com/u/0/reporting/48670ca8-b5c7-4f0b-a3dc-14028ae16d53/page/3lBTB?s=qanOEECBl8A
+* https://datastudio.google.com/s/oFSSsjw2kAY
 
 # Contact
 
