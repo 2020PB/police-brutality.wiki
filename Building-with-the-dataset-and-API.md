@@ -2,6 +2,7 @@ The [structured dataset](https://github.com/2020PB/police-brutality/tree/data_bu
 
 # Built with the dataset
 
+* https://policebrutality.netlify.app/ - list of events you can visually see per state, or per city.
 * https://onebadapple.org/ - Mega list of events
 * https://bread.codes/PoliceBrutality/ - Timeline of police brutality events
 * https://too-many-incidents.netlify.app/ - see the incidents as cards, sort by date, and location
